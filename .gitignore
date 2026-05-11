@@ -1,0 +1,7 @@
+build/
+*.xcodeproj
+*.icns
+FrameIt.png
+FrameIt_masked.png
+AppIconTemplate.png
+*.iconset
