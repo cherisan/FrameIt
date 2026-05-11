@@ -2,6 +2,10 @@
 
 A native macOS application for framing images with customizable canvas sizes, padding, backgrounds, and web-optimized exports.
 
+
+<img width="1512" height="1040" alt="Screenshot 2026-05-12 at 00 23 18" src="https://github.com/user-attachments/assets/2d6117e3-40fb-43ec-a72b-acf70f194ef2" />
+
+
 ## Features
 
 - 🖼️ Drag and drop image loading
